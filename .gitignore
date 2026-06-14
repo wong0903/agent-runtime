@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets — never commit your API key
+.env
+
+# Runtime artifacts (the agent creates these locally)
+notes/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
